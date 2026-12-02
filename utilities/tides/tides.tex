@@ -100,7 +100,7 @@
     \draw[black, fill] (-6.0,\EY-0.7) circle (0.05);
     \draw[black, fill] (-5.3, \EY) circle (0.05);
     \node[] at (-4.4, \EY-0.15) {\tiny{Moon nearpoint}};
-    \node[below=0.7cm] at (Earth) {\tiny{Moon midpoint,}};
+    \node[below=0.7cm] at (Earth) {\tiny{Moon "midpoint",}};
     \node[below=0.9cm] at (Earth) {\tiny{Sun nearpoint}};
 
     % --- MOON ---
@@ -142,12 +142,24 @@
 
 %   \node[] at (-2.5,\EY+1.5) {$M_{mid}-M_0\approx M_0 \dfrac{r_E}{d_M}$};
 
+%   \draw[thin] (-2.5,\EY-4.7) -- (3.5,\EY-4.7) {};
     \draw[thin] (-2.5,\EY-4.7) -- (0.5,\EY-4.7) {};
+    \draw[-, thick, blue] (0.5,\EY-4.7) -- (3.5,\EY-4.7) {};
+
     \draw[thin] (-2.5,\EY-4.7) -- (-2.5,\EY-6.7) {};
     \draw[thin] (-2.5,\EY-6.7) -- (0.5,\EY-6.7){};
-    \draw[thin] (0.5,\EY-4.7) -- (0.5,\EY-6.7){};
+
+    \draw[-, thick, blue] (0.5,\EY-6.7) -- (3.5,\EY-6.7){};
+    \draw[-, thick, blue] (3.5,\EY-4.7) -- (3.5,\EY-6.7){};
+
     \node[] at (-1,\EY-5) {$G=6.7e-11$};
     \node[] at (-1,\EY-6) {$F=\dfrac{G M_1 M_2}{{D_{12}}^2}$};
+
+%   \draw[-, thick, blue] (+0.5,\EY-4.7) -- (+0.5,\EY-6.7) {};
+%   \draw[thin] (+0.5,\EY-4.7) -- (+0.5,\EY-6.7) {};               vertical line btwn physics and earth
+
+    \node[] at (+1.9,\EY-5.) {$g=9.8 [m / s^2]$};
+    \node[] at (+1.8,\EY-6.) {$=\dfrac{G M_E}{{R_{E}}^2}$};
 
     \node[] at (-0.5,\EY+2.9) {$\dfrac{G M_{_E} M_{_L}}{D_{_L} D_{_L}}=\dfrac{6.7e-11\hspace{0.75mm}\cdot\hspace{0.75mm}6.0e24\hspace{0.75mm}\cdot\hspace{0.75mm}7.4e22}{3.8e8\hspace{0.75mm}\cdot\hspace{0.75mm}3.8e8}=2.1e20\hspace{0.75mm}[kg\hspace{0.75mm}m/s^2]$};
 
