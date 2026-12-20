@@ -85,14 +85,15 @@
     % --- EARTH ---
     \draw[blue, ultra thick, opacity=0.6] (Earth) circle (\rEarth + 0.1);
 
-    \draw[-, thick, blue] (-8.3,\EY+3.5) -- (-6.,\EY+3.5) {};
-    \draw[-, thick, blue] (-8.3,\EY+3.5) -- (-8.3,\EY+1.8) {};
+    \draw[-, thick, blue] (-9.0,\EY+4.5) -- (-5.6,\EY+4.5) {};
+    \draw[-, thick, blue] (-9.0,\EY+4.5) -- (-9.0,\EY+1.8) {};
+    \node[above left=1.3cm] at (-4.3,\EY+2) {$\rho_{_E}=\dfrac{M_E}{\tfrac{4}{3}\pi R_E^3}=5.5e3$};
     \node[above left=0.8cm] at (-5.3,\EY+2) {$R_E=6.4e6$};
     \node[above left=0.3cm] at (-5.7,\EY+2) {$M_E=6.0e24$};
     \node[above=0.8cm] at (\EX-1, \EY+1) {\textbf{E}arth $(0, 0)$};
 %   \node[above=0.8cm] at (Earth) {\textbf{E}arth $(0, 0)$};
-    \draw[-, thick, blue] (-8.3,\EY+1.8) -- (-6.,\EY+1.8) {};
-    \draw[-, thick, blue] (-6.,\EY+1.8) -- (-6.,\EY+3.5){};
+    \draw[-, thick, blue] (-9.0,\EY+1.8) -- (-5.6,\EY+1.8) {};
+    \draw[-, thick, blue] (-5.6,\EY+1.8) -- (-5.6,\EY+4.5){};
 
 %   \node[below=0.05cm] at (Earth) {$6.4e6$};
 %   \node[above=0.5cm] at (Earth) {$\Large\cdot$};
@@ -155,8 +156,9 @@
     \node[] at (-1,\EY-5) {$G=6.7e-11$};
     \node[] at (-1,\EY-6) {$F=\dfrac{G M_1 M_2}{{D_{12}}^2}$};
 
-%   \draw[-, thick, blue] (+0.5,\EY-4.7) -- (+0.5,\EY-6.7) {};
-%   \draw[thin] (+0.5,\EY-4.7) -- (+0.5,\EY-6.7) {};               vertical line btwn physics and earth
+%   \draw[-, thick, blue] (+0.53,\EY-4.7) -- (+0.53,\EY-6.7) {};
+    \draw[-, thick, blue    ] (+0.53,\EY-4.7) -- (+0.53,\EY-6.7) {};
+    \draw[-, thick, black   ] (+0.49,\EY-4.7) -- (+0.49,\EY-6.7) {};               vertical line btwn physics and earth
 
     \node[] at (+1.9,\EY-5.) {$g=9.8 [m / s^2]$};
     \node[] at (+1.8,\EY-6.) {$=\dfrac{G M_E}{{R_{E}}^2}$};
