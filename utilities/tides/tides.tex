@@ -55,6 +55,8 @@
     \def\MBLX{1.6}
     \def\MBUY{9.5}
 
+    \def\PXO{-1.9}
+
 %   \draw[->, ultra thick, black!30!white, ultra thick, opacity=0.6] (\Z-1,\EY+2) -- (\Z,\EY+2) node[midway, above] {$\hat{x}$};
 %   \draw[->, #E6E1D3] (\Z-1,\EY+2) -- (\Z,\EY+2) node[midway, above] {$\hat{x}$};
 %   \draw[->, myMoonColor] (\Z-1,\EY+2) -- (\Z,\EY+2) node[midway, above] {$\hat{x}$};
@@ -85,15 +87,19 @@
     % --- EARTH ---
     \draw[blue, ultra thick, opacity=0.6] (Earth) circle (\rEarth + 0.1);
 
-    \draw[-, thick, blue] (-9.0,\EY+4.5) -- (-5.6,\EY+4.5) {};
-    \draw[-, thick, blue] (-9.0,\EY+4.5) -- (-9.0,\EY+1.8) {};
-    \node[above left=1.3cm] at (-4.3,\EY+2) {$\rho_{_E}=\dfrac{M_E}{\tfrac{4}{3}\pi R_E^3}=5.5e3$};
+%   \draw[-, thick, blue] (-9.0,\EY+4.5) -- (-5.6,\EY+4.5) {};
+    \draw[-, thick, blue] (-9.0,\EY+3.33) -- (-9.0,\EY+1.8) {};
+
+%   \node[above left=1.3cm] at (-4.3,\EY+2) {$\rho_{_E}=\dfrac{M_E}{\tfrac{4}{3}\pi R_E^3}=5.5e3$};
+
+    \draw[-, thick, blue] (-9.0,\EY+3.33) -- (-5.6,\EY+3.33) {};
     \node[above left=0.8cm] at (-5.3,\EY+2) {$R_E=6.4e6$};
     \node[above left=0.3cm] at (-5.7,\EY+2) {$M_E=6.0e24$};
     \node[above=0.8cm] at (\EX-1, \EY+1) {\textbf{E}arth $(0, 0)$};
 %   \node[above=0.8cm] at (Earth) {\textbf{E}arth $(0, 0)$};
+
     \draw[-, thick, blue] (-9.0,\EY+1.8) -- (-5.6,\EY+1.8) {};
-    \draw[-, thick, blue] (-5.6,\EY+1.8) -- (-5.6,\EY+4.5){};
+    \draw[-, thick, blue] (-5.6,\EY+1.8) -- (-5.6,\EY+3.33){};
 
 %   \node[below=0.05cm] at (Earth) {$6.4e6$};
 %   \node[above=0.5cm] at (Earth) {$\Large\cdot$};
@@ -144,24 +150,30 @@
 %   \node[] at (-2.5,\EY+1.5) {$M_{mid}-M_0\approx M_0 \dfrac{r_E}{d_M}$};
 
 %   \draw[thin] (-2.5,\EY-4.7) -- (3.5,\EY-4.7) {};
-    \draw[thin] (-2.5,\EY-4.7) -- (0.5,\EY-4.7) {};
-    \draw[-, thick, blue] (0.5,\EY-4.7) -- (3.5,\EY-4.7) {};
+    \draw[thin] (-2.5+\PXO,\EY-4.7) -- (0.5+\PXO,\EY-4.7) {};
+    \draw[-, thick, blue] (0.5+\PXO,\EY-4.7) -- (3.2+\PXO,\EY-4.7) {};
 
-    \draw[thin] (-2.5,\EY-4.7) -- (-2.5,\EY-6.7) {};
-    \draw[thin] (-2.5,\EY-6.7) -- (0.5,\EY-6.7){};
+    \draw[thin] (-2.5+\PXO,\EY-4.7) -- (-2.5+\PXO,\EY-6.7) {};
+    \draw[thin] (-2.5+\PXO,\EY-6.7) -- (0.5+\PXO,\EY-6.7){};
 
-    \draw[-, thick, blue] (0.5,\EY-6.7) -- (3.5,\EY-6.7){};
-    \draw[-, thick, blue] (3.5,\EY-4.7) -- (3.5,\EY-6.7){};
+    \draw[-, thick, blue] (0.5+\PXO,\EY-6.7) -- (3.2+\PXO,\EY-6.7){};
+    \draw[-, thick, blue] (3.2+\PXO,\EY-4.7) -- (3.2+\PXO,\EY-6.7){};
 
-    \node[] at (-1,\EY-5) {$G=6.7e-11$};
-    \node[] at (-1,\EY-6) {$F=\dfrac{G M_1 M_2}{{D_{12}}^2}$};
+    \node[] at (-1+\PXO,\EY-5) {$G=6.7e-11$};
+    \node[] at (-1+\PXO,\EY-6) {$F=\dfrac{G M_1 M_2}{{D_{12}}^2}$};
 
 %   \draw[-, thick, blue] (+0.53,\EY-4.7) -- (+0.53,\EY-6.7) {};
-    \draw[-, thick, blue    ] (+0.53,\EY-4.7) -- (+0.53,\EY-6.7) {};
-    \draw[-, thick, black   ] (+0.49,\EY-4.7) -- (+0.49,\EY-6.7) {};               vertical line btwn physics and earth
+    \draw[-, thick, blue    ] (+0.53+\PXO,\EY-4.7) -- (+0.53+\PXO,\EY-6.7) {};
+    \draw[-, thick, black   ] (+0.49+\PXO,\EY-4.7) -- (+0.49+\PXO,\EY-6.7) {};               vertical line btwn physics and earth
 
-    \node[] at (+1.9,\EY-5.) {$g=9.8 [m / s^2]$};
-    \node[] at (+1.8,\EY-6.) {$=\dfrac{G M_E}{{R_{E}}^2}$};
+    \node[] at (+1.9+\PXO,\EY-5.) {$g=9.8 [m / s^2]$};
+    \node[] at (+1.8+\PXO,\EY-6.) {$=\dfrac{G M_E}{{R_{E}}^2}$};
+
+    \draw[-, thick, blue] (1.3,\EY-4.7) -- (4.4,\EY-4.7){};
+    \node[] at (2.9,\EY-5) {$\rho_{_E}=5.5e3[kg/m^3]$};
+    \draw[-, thick, blue    ] (4.4,\EY-4.7) -- (4.4,\EY-6.7) {};
+    \node[] at (2.9,\EY-6) {$=\dfrac{M_E}{V_E}=\dfrac{M_E}{\tfrac{4}{3}\pi R_E^3}$};
+    \draw[-, thick, blue] (1.3,\EY-6.7) -- (4.4,\EY-6.7){};
 
     \node[] at (-0.5,\EY+2.9) {$\dfrac{G M_{_E} M_{_L}}{D_{_L} D_{_L}}=\dfrac{6.7e-11\hspace{0.75mm}\cdot\hspace{0.75mm}6.0e24\hspace{0.75mm}\cdot\hspace{0.75mm}7.4e22}{3.8e8\hspace{0.75mm}\cdot\hspace{0.75mm}3.8e8}=2.1e20\hspace{0.75mm}[kg\hspace{0.75mm}m/s^2]$};
 
