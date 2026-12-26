@@ -6,13 +6,14 @@ This document,
 
 overviews the code capability. It is called the "Manual", here. It was created for the USPAS (U.S. Particle Accelerator School) course held in 2005 at Cornell University, in Ithaca, N.Y. 
 It is probably the best single source for the actual code capabilities of this software. Limited
-Electric Field tracking has been added since.
+Electric Field tracking, "ETEAPOT", has been added since.
 
 This directory,
 
           https://github.com/jtalman/ual2/tree/main/docs/TheBook/
 
 overviews the theoretical capability. It is called the "Book", here. It is probably the best single source.
+It is quite extensive!
 
 Many documents intermediate between the Manual and the Book exist. Code examples, as well. These are mostly command line based, here called "Legacy". Code examples that are graphical user interface based, and generate sophisticated graphs have been ported. The originals are partially documented in the Manual.
 
