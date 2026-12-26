@@ -5,7 +5,7 @@ This document,
           https://github.com/jtalman/ual2/blob/main/docs/TheManual/CornellUSPAS.pdf
 
 overviews the code capability. It is called the "Manual", here. It was created for the USPAS (U.S. Particle Accelerator School) course held in 2005 at Cornell University, in Ithaca, N.Y. 
-It is probably the best single source for the actual code capabilities of this software. Limitted
+It is probably the best single source for the actual code capabilities of this software. Limited
 Electric Field tracking has been added since.
 
 This directory,
