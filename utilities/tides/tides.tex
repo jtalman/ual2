@@ -7,6 +7,8 @@
 
 \usepackage{amsmath}
 \usepackage{lmodern} % Enforces continuous scaling for math/subscripts
+\usepackage{graphicx}
+
 \usetikzlibrary{calc}
 \usetikzlibrary{arrows.meta}
 
@@ -61,14 +63,19 @@
 %   \draw[->, #E6E1D3] (\Z-1,\EY+2) -- (\Z,\EY+2) node[midway, above] {$\hat{x}$};
 %   \draw[->, myMoonColor] (\Z-1,\EY+2) -- (\Z,\EY+2) node[midway, above] {$\hat{x}$};
 %   \draw[->, ultra thick, myMoonSilver, opacity=1.0] (\Z-1,\EY+2) -- (\Z,\EY+2) node[midway, above] {$\hat{x}$};
-    \draw[->, ultra thick, black!20!white, opacity=1.0] (\Z-1,\EY+2) -- (\Z,\EY+2) node[midway, above] {$\hat{x}$};
+    \draw[->, ultra thick, black!40!white, opacity=1.0] (\Z-1,\EY+1.5) -- (\Z+0.5,\EY+1.5) node[right] {\scalebox{1.5}{$\hat{x}$}};
+%   \draw[->, ultra thick, black!40!white, opacity=1.0] (\Z-1,\EY+1.5) -- (\Z,\EY+1.5) node[right] \Large{{$\hat{x}$}};
+    \node[] at (\Z+1.2,\EY+1.0) {toward Moon};
 %   \draw[->, ultra thick, myMoonColor, opacity=1.0] (\Z-1,\EY+2) -- (\Z,\EY+2) node[midway, above] {$\hat{x}$};
 
-    \draw[->, ultra thick, yellow] (\Z-1,\EY+2) -- (\Z-1,\EY+1) node[midway, left] {$\hat{y}$};
+    \draw[->, ultra thick, yellow] (\Z-1,\EY+1.5) -- (\Z-1,\EY+0.0) node[midway, below=0.7cm] {\scalebox{1.5}{$\hat{y}$}};
+%   \draw[->, ultra thick, yellow] (\Z-1,\EY+1.5) -- (\Z-1,\EY+0.5) node[midway, left] {\scalebox{1.5}{$\hat{y}$}};
+%   \draw[->, ultra thick, yellow] (\Z-1,\EY+1.5) -- (\Z-1,\EY+0.5) node[midway, left] {$\hat{y}$};
 %   \draw[->, ultra thick, blue] (\Xhat,\EY+1) -- (\Xhat-1,\EY+1) node[midway, above] {$\hat{x}$};
 %   \draw[->, ultra thick, red] (\Xhat,\EY+1) -- (\Xhat,\EY) node[midway, left] {$\hat{y}$};
 %   \draw[->, ultra thick, blue] (\EX+\hat,\EY+1) -- (\EX+\hat-1,\EY+1) node[midway, above] {$\hat{x}$};
 %   \draw[->, ultra thick, red] (\EX+\hat,\EY+1) -- (\EX+\hat,\EY) node[midway, left] {$\hat{y}$};
+    \node[] at (\Z-1,\EY-0.8) {toward Sun};
 
     % --- SUN ---
     \draw[yellow!90!orange, ultra thick, opacity=0.6] (Sun) circle (\rSun + 0.1);
@@ -111,15 +118,18 @@
     \node[below=0.9cm] at (Earth) {\tiny{Sun nearpoint}};
 
     % --- MOON ---
-    \draw[-, thick, black!20!white] (\MBLX, \MBUY) -- (\MBLX+2.8, \MBUY) {};
-    \draw[-, thick, black!20!white] (\MBLX, \MBUY) -- (\MBLX, \MBUY-1) {};
-    \draw[-, thick, black!20!white] (\MBLX, \MBUY-1) -- (\MBLX+2.8, \MBUY-1) {};
-    \draw[-, thick, black!20!white] (\MBLX+2.8, \MBUY-1) -- (\MBLX+2.8, \MBUY) {};
+    \draw[-, thick, black!40!white] (\MBLX, \MBUY) -- (\MBLX+2.8, \MBUY) {};
+    \draw[-, thick, black!40!white] (\MBLX, \MBUY) -- (\MBLX, \MBUY-1) {};
+    \draw[-, thick, black!40!white] (\MBLX, \MBUY-1) -- (\MBLX+2.8, \MBUY-1) {};
+    \draw[-, thick, black!40!white] (\MBLX+2.8, \MBUY-1) -- (\MBLX+2.8, \MBUY) {};
     \node[above=1cm] at (moon) {$M_L=7.4e22$};
     \node[above=0.5cm] at (moon) {Moon $(3.8e8,0)$};
-    \draw[ultra thick, black!20!white, opacity=1.0] (moon) circle (\rmoon + 0.1);
+
+%   \draw[ultra thick, green!40!white, opacity=1.0] (moon) circle (\rmoon + 0.1);
+    \draw[ultra thick, black!40!white, opacity=1.0] (moon) circle (\rmoon + 0.1);
 %   \draw[ultra thick, myMoonColor, opacity=1.0] (moon) circle (\rmoon + 0.1);
 %   \draw[black!30!white, ultra thick, opacity=0.6] (moon) circle (\rmoon + 0.1);
+
     \node[right=0.5cm] at (moon) {"\textbf{L}una"};
 
 %   \node[] at (-1.0,\EY+1)  {$\overrightarrow{D_{mid}}=D_L\cdot(1,sin(\alpha_L))$};
