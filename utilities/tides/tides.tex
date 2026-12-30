@@ -23,6 +23,15 @@
 \begin{document}
  \begin{tikzpicture}
 %\begin{tikzpicture}[remember picture, overlay]
+    % Parameters: radius R and terminator semi-minor axis b (0 < b < R)
+%   \def\R{0.3}
+%   \def\b{0.2}
+
+% \def\R{3cm}   % Outer radius
+% \def\b{1.5cm} % Inner horizontal semi-axis (controls thickness)
+
+  \def\R{0.3cm}   % Outer radius
+  \def\b{0.15cm} % Inner horizontal semi-axis (controls thickness)
 
     \def\dm{5.0}    % Earth distance from moon along x-axis
     \def\de{4.0}    % Earth distance from moon along x-axis
@@ -126,13 +135,49 @@
     \node[above=1cm] at (moon) {$M_L=7.4e22$};
     \node[above=0.5cm] at (moon) {Moon $(3.8e8,0)$};
 
+    % 1. Full unlit lunar disk (dark side)
+%   \fill[gray!35] (moon) circle (\rmoon-0.01);
+%   \fill[gray!35] (3,\EY) circle (\rmoon-0.1);
+%   \fill[gray!35] (0,0) circle (\R);
+
+    % 2. Illuminated waxing crescent (right side)
+%   \coordinate (moon)  at (3,\EY);
+%   \fill[gray!10] (2.9,\EY+0.4) 
+%   \fill[gray!10] (moon) 
+%   \fill[gray!10] (2.9,\EY+0.3) 
+%   \fill[gray!10] (3.0,\EY-0.3) 
+%   \fill[gray!10] (moon) 
+%       arc[start angle=-90, end angle=-270, radius=0.2] 
+%       arc[start angle=-270, end angle=-90, x radius=0.13, y radius=0.2] 
+%       arc[start angle=-90, end angle=-270, radius=\rmoon] 
+%       arc[start angle=-270, end angle=-90, x radius=0.13, y radius=\rmoon] 
+%       arc[start angle=90, end angle=-90, radius=\rmoon] 
+%       arc[start angle=-90, end angle=90, x radius=0.13, y radius=\rmoon] 
+%       -- cycle;
+    % 3. Outer border
+%   \draw[thick, black] (moon) circle (\rmoon);
+
 %   \draw[ultra thick, green!40!white, opacity=1.0] (moon) circle (\rmoon + 0.1);
-    \draw[fill, ultra thick, gray!40, opacity=1.0] (moon) circle (\rmoon + 0.1);
+%   \draw[fill, ultra thick, gray!40, opacity=1.0] (moon) circle (\rmoon);
 %   \fill[black, opacity=0.75] (0, \rmoon) arc (90:280:\rmoon) -- (0, -\rmoon) arc (-90:90:0.8 and \rmoon) -- cycle;
 % Add inside the clipped scope for a crescent/gibbous shadow
 
 %   \draw[ultra thick, myMoonColor, opacity=1.0] (moon) circle (\rmoon + 0.1);
 %   \draw[black!30!white, ultra thick, opacity=0.6] (moon) circle (\rmoon + 0.1);
+
+  % Rotate by 45 degrees so the 180-270-360 belly faces Southwest (225 deg)
+  \begin{scope}[xshift=3cm, yshift=8cm]
+  \begin{scope}[rotate=45]
+    \fill[gray!35] (moon) circle (\rmoon-0.01);
+    \fill[gray!10] 
+      (0,-\R) % Starts at 270 deg (becomes 315 deg after rotation)
+      arc[start angle=270, end angle=90, x radius=\R, y radius=\R]
+      arc[start angle=90, end angle=270, x radius=\b, y radius=\R]
+      -- cycle;
+      
+    \draw (0,0) circle[radius=\R];
+  \end{scope}
+  \end{scope}
 
     \node[right=0.5cm] at (moon) {"\textbf{L}una"};
 
